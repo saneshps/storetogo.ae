@@ -43,6 +43,7 @@
 	<link rel="stylesheet" href="css/home.css" >
   <link rel="stylesheet" href="css/testim.css" >
   <link rel="stylesheet" href="css/product.css" >
+  <link rel="stylesheet" href="css/sr5.css" >
 <!--***************************************-->
 
 
@@ -161,7 +162,7 @@
 
 
 <!-- STRT -->
-<div class="row sty-wid centet-all asdffASCVBN">
+<div class="row sty-wid centet-all asdffASCVBN sr5-section">
 <div class="yCmsComponent sortimo-component-slot snclxAVNlmdvbjk" style="margin-right: 10px">
 <div class="sortimo-component square-small text-picture-component square-small-right" id="comp_00002ZGJ">
   <div class="row" style="background-color: #eeeff1;">
