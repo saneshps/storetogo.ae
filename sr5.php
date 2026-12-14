@@ -837,9 +837,9 @@
 
 
 <!-- STRT -->
-<div class="row sty-wid">
+<div class="row sty-wid sr5-compatible-row">
  <div class="yCmsComponent sortimo-component-slot clearfix  centet-all">
-<div class="sortimo-component wide-low text-picture-component wide-low-left" id="comp_000019NZ">
+<div class="sortimo-component wide-low text-picture-component wide-low-left sr5-compatible" id="comp_000019NZ">
   <div class="row" style="background-color: #eeeff1;">
     <div class="image-container sdfqwervqw" style="width: 695px; height: 340px;
         background-image: url('images/product/fahrzeugeinrichtung-sr5-boxxen-kompatibel-695x340.jpg');  float: left;">
@@ -866,9 +866,9 @@
 </div>
 <!-- END -->
 <!-- STRT -->
-<div class="row sty-wid">
+<div class="row sty-wid sr5-compatible-row">
  <div class="yCmsComponent sortimo-component-slot clearfix centet-all">
-<div class="sortimo-component wide-low text-picture-component wide-low-right" id="comp_000019O1">
+<div class="sortimo-component wide-low text-picture-component wide-low-right sr5-compatible" id="comp_000019O1">
   <div class="row" style="background-color: #eeeff1;">
     <div class="sortimo-blue-link text-container sortimo-dark-hover" style="width: 695px; min-height: 340px; float: left;background-color: #eeeff1;color: #546373;
       ">
@@ -896,9 +896,9 @@
 <!-- END -->
 
 <!-- STRT -->
-<div class="row sty-wid">
+<div class="row sty-wid sr5-compatible-row">
  <div class="yCmsComponent sortimo-component-slot clearfix centet-all">
-<div class="sortimo-component wide-low text-picture-component wide-low-left" id="comp_000019O0">
+<div class="sortimo-component wide-low text-picture-component wide-low-left sr5-compatible" id="comp_000019O0">
   <div class="row" style="background-color: #eeeff1;">
     <div class="image-container sdfqwervqw" style="width: 695px; height: 340px;
         background-image: url('images/product/fahrzeugeinrichtung-sr5-hersteller-kompatibel-695x3401.jpg');  float: left;">
@@ -953,9 +953,9 @@
 
 
 <!-- STRT -->
-<div class="row sty-wid1">
+<div class="row sty-wid1 sr5-compatible-row">
   <div class="yCmsComponent sortimo-component-slot clearfix centet-all">
-<div class="sortimo-component wide-high text-picture-component wide-high-right" id="comp_000019L2">
+<div class="sortimo-component wide-high text-picture-component wide-high-right sr5-compatible" id="comp_000019L2">
   <div class="row" style="background-color: #eeeff1;">
     <div class="sortimo-blue-link text-container sortimo-dark-hover" style="width: 695px; min-height: 510px; float: left;background-color: #eeeff1;color: #546373;
       ">
@@ -995,9 +995,9 @@
 <!-- END -->
 
 <!-- STRT -->
-<div class="row sty-wid">
+<div class="row sty-wid sr5-compatible-row">
   <div class="yCmsComponent sortimo-component-slot clearfix centet-all">
-<div class="sortimo-component wide-high text-picture-component wide-high-left" id="comp_000019OH">
+<div class="sortimo-component wide-high text-picture-component wide-high-left sr5-compatible" id="comp_000019OH">
   <div class="row" style="background-color: #eeeff1;">
     <div class="image-container sdfqwervqw" style="width: 695px; height: 510px;
         background-image: url('images/product/fahrzeugeinrichtungen-jumbounit-695x510.jpg');  float: left;">
