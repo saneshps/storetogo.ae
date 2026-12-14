@@ -22,3 +22,9 @@ yarn-error.log
 
 # Ignore initial PHP upgrader backup
 .htaccess.phpupgrader.initial
+
+# Ignore database connection file
+db_connect.php
+
+# Ignore configuration files
+config.php

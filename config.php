@@ -29,9 +29,9 @@ define('UPLOADS', URL . 'public/uploads/');
 
 
 $host='localhost';
-$user='hcoyym1o_storeto';
-$db='hcoyym1o_storetogo';
-$password='oJS#5$88!gr}';
+$user='root';
+$db='storeto_ae';
+$password='';
 $con = mysqli_connect($host,$user,$password,$db) or die('error');
 //mysqli_select_db($db, $con);
 
